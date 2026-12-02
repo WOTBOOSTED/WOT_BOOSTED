@@ -638,7 +638,7 @@ window.addEventListener('load', function () {
     </div>
     <div class="mp-info">
       <h2 class="mp-name" id="mpName" data-t-html="mp_name">Усі мої моди — <span>в одному встановлювачі</span></h2>
-      <div class="mp-specs"><div><small data-t="mp_ver_l">Версія</small><b class="r">76</b></div><div><small data-t="mp_client_l">Під клієнт</small><b>2.4.2.0</b></div><div><small data-t="mp_date_l">Викладено</small><b data-t="mp_date_v">02.12.2026</b></div></div>
+      <div class="mp-specs"><div><small data-t="mp_ver_l">Версія</small><b class="r" id="mpVer">76</b></div><div><small data-t="mp_client_l">Під клієнт</small><b id="mpClient">2.4.2.0</b></div><div><small data-t="mp_date_l">Викладено</small><b data-t="mp_date_v">02.12.2026</b></div></div>
       <p class="mp-desc" data-t="mp_desc">Ставиш галочками лише те, що потрібно. Встановлювач сам знайде гру, почистить старі моди й запам’ятає твій вибір.</p>
     </div>
     <div class="mp-dl">
@@ -892,6 +892,28 @@ function setLang(lang) {
 }
 // мова сторінки задається адресою: /… — українська, /en/… — англійська
 setLang(document.documentElement.lang === 'en' ? 'en' : 'uk');
+// версія, клієнт, дата й розмір — з останнього релізу на GitHub (/api/modpack); у HTML лишаються запасні значення
+(function () {
+  if (!window.fetch) return;
+  fetch('/api/modpack').then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+    if (!d) return;
+    if (d.version) document.getElementById('mpVer').textContent = d.version;
+    if (d.client) document.getElementById('mpClient').textContent = d.client;
+    if (d.date) {
+      var dt = new Date(d.date);
+      if (!isNaN(dt)) {
+        var p = function (n) { return (n < 10 ? '0' : '') + n; };
+        translations.uk.mp_date_v = p(dt.getDate()) + '.' + p(dt.getMonth() + 1) + '.' + dt.getFullYear();
+        translations.en.mp_date_v = dt.getDate() + ' ' + ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][dt.getMonth()] + ' ' + dt.getFullYear();
+      }
+    }
+    if (d.size) {
+      var mb = Math.round(d.size / 1048576);
+      translations.uk.mp_size = mb + ' МБ'; translations.en.mp_size = mb + ' MB';
+    }
+    setLang(currentLang);
+  }).catch(function () {});
+})();
 // новорічний сніг у головній картці (лише коли ввімкнено .ny)
 (function () {
   if (!document.documentElement.classList.contains('ny')) return;
