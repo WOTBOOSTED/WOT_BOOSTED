@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'wot-boosted-v86';
+const CACHE_VERSION = 'wot-boosted-v87';
 const STATIC_CACHE = [
   '/',
   '/index.html',
