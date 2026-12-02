@@ -501,6 +501,8 @@
   .mp-btn:hover { background: linear-gradient(180deg, #ee6d76 0%, #d44f5a 100%); transform: translateY(-1px); filter: drop-shadow(0 8px 18px rgba(225,45,60,.3)); }
   .mp-btn svg { width: 22px; height: 22px; flex-shrink: 0; }
   .mp-meta { color: var(--text-muted); font-size: 13px; letter-spacing: .3px; white-space: nowrap; }
+  .mp-os { display: inline-flex; align-items: center; gap: 5px; vertical-align: -2px; }
+  .mp-os svg { width: 15px; height: 15px; flex-shrink: 0; }
   /* заголовки блоків */
   .mp-h2 { font-family: 'WB Head', 'Russo One', sans-serif; font-weight: 400; font-size: 26px; text-transform: uppercase; letter-spacing: 1px; text-align: center; margin: 56px 0 22px; }
   .mp-h2 span { color: var(--gold); }
@@ -643,7 +645,7 @@ window.addEventListener('load', function () {
     </div>
     <div class="mp-dl">
       <a class="mp-btn" id="mpDownload" href="https://github.com/WOTBOOSTED/WOT_BOOSTED/releases/latest/download/WB_26.exe" rel="nofollow"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m6.5 10 5.5 5.5 5.5-5.5"/><path d="M4 20h16"/></svg><span data-t="mp_btn">Download</span></a>
-      <div class="mp-meta">WB_26.exe · <span data-t="mp_size">42 MB</span> · Windows</div>
+      <div class="mp-meta">WB_26.exe · <span data-t="mp_size">42 MB</span> · <span class="mp-os"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="12.5" rx="1.8"/><path d="M8.5 20.5h7M12 16.5v4"/></svg>Windows</span></div>
     </div>
   </section>
 
