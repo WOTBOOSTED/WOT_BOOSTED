@@ -640,7 +640,7 @@ window.addEventListener('load', function () {
     </div>
     <div class="mp-info">
       <h2 class="mp-name" id="mpName" data-t-html="mp_name">Усі мої моди — <span>в одному встановлювачі</span></h2>
-      <div class="mp-specs"><div><small data-t="mp_ver_l">Версія</small><b class="r">79</b></div><div><small data-t="mp_client_l">Під клієнт</small><b>2.4.2.0</b></div><div><small data-t="mp_date_l">Викладено</small><b data-t="mp_date_v">03.12.2026</b></div></div>
+      <div class="mp-specs"><div><small data-t="mp_ver_l">Версія</small><b class="r">80</b></div><div><small data-t="mp_client_l">Під клієнт</small><b>2.4.2.0</b></div><div><small data-t="mp_date_l">Викладено</small><b data-t="mp_date_v">05.12.2026</b></div></div>
       <p class="mp-desc" data-t="mp_desc">Ставиш галочками лише те, що потрібно. Встановлювач сам знайде гру, почистить старі моди й запам’ятає твій вибір.</p>
     </div>
     <div class="mp-dl">
@@ -680,6 +680,7 @@ window.addEventListener('load', function () {
       </section>
       <section class="mp-card mp-cat">
         <h3 data-t="c_gfx">Графіка</h3>
+        <div class="mp-mod"><b data-t="m_hl">Світлий ангар</b><p data-t="m_hl_d">Темна «віньєтка», яку WG накладає на сцену ангара, стає набагато слабшою — ангар світлий, без затемнення по краях.</p></div>
         <div class="mp-mod"><b data-t="m_fog">Прибирання туману</b><p data-t="m_fog_d">Прибирає туман на 60 мапах — може додати FPS.</p></div>
         <div class="mp-mod"><b data-t="m_fx">Вимкнення ефектів</b><p data-t="m_fx_d">Вимикає зайві візуальні ефекти в бою.</p></div>
         <div class="mp-mod"><b data-t="m_tags">Вимкнення жетонів</b><p data-t="m_tags_d">Не показує жетони гравців на початку бою.</p></div>
@@ -740,7 +741,7 @@ window.addEventListener('load', function () {
 const translations = {
   uk: { page_title: 'Модпак WB — WOT BOOSTED', nav_tg: 'Замовити', nav_boost: 'Буст', nav_top: 'Топ танків', nav_streams: 'Стріми',
         nav_group: 'Група', nav_settings: 'Налаштування', nav_modpack: 'Модпак',
-        mp_title: 'МОДПАК <span>WB</span>', mp_ny: 'З Новим роком', mp_ver_l: 'Версія', mp_client_l: 'Під клієнт', mp_date_l: 'Викладено', mp_date_v: '03.12.2026',
+        mp_title: 'МОДПАК <span>WB</span>', mp_ny: 'З Новим роком', mp_ver_l: 'Версія', mp_client_l: 'Під клієнт', mp_date_l: 'Викладено', mp_date_v: '05.12.2026',
         mp_name: "Усі мої моди — <span>в одному встановлювачі</span>",
         mp_desc: "Ставиш галочками лише те, що потрібно. Встановлювач сам знайде гру, почистить старі моди й запам’ятає твій вибір.",
         mp_btn: "Завантажити",
@@ -796,6 +797,8 @@ const translations = {
         m_clean: "Чистий приціл",
         m_clean_d: "Без похитування, затемнення й зеленого відтінку в снайперському режимі, без червоного спалаху й тряски камери при влучанні в тебе.",
         c_gfx: "Графіка",
+        m_hl: "Світлий ангар",
+        m_hl_d: "Темна «віньєтка», яку WG накладає на сцену ангара, стає набагато слабшою — ангар світлий, без затемнення по краях.",
         m_fog: "Прибирання туману",
         m_fog_d: "Прибирає туман на 60 мапах — може додати FPS.",
         m_fx: "Вимкнення ефектів",
@@ -811,7 +814,7 @@ const translations = {
         footer_copy: 'WOT\u00a0BOOSTED. Всі\u00a0права\u00a0захищені.' },
   en: { page_title: 'WB Modpack — WOT BOOSTED', nav_tg: 'Order', nav_boost: 'Boost', nav_top: 'Top tanks', nav_streams: 'Streams',
         nav_group: 'Group', nav_settings: 'Settings', nav_modpack: 'Modpack',
-        mp_title: '<span>WB</span> MODPACK', mp_ny: 'Happy New Year', mp_ver_l: 'Version', mp_client_l: 'For client', mp_date_l: 'Released', mp_date_v: '3 Dec 2026',
+        mp_title: '<span>WB</span> MODPACK', mp_ny: 'Happy New Year', mp_ver_l: 'Version', mp_client_l: 'For client', mp_date_l: 'Released', mp_date_v: '5 Dec 2026',
         mp_name: "All my mods — <span>in one installer</span>",
         mp_desc: "Tick only what you need. The installer finds the game by itself, cleans out old mods and remembers your choice.",
         mp_btn: "Download",
@@ -868,6 +871,8 @@ const translations = {
         m_ret_d: "The aiming circle moves smoothly with a 1 ms response, and the circle itself is smaller and tuned. You can take only the smoothness or only the circle.",
         m_clean: "Clean sight",
         m_clean_d: "No reticle sway, darkening or green tint in sniper mode, no red flash or camera shake when you get hit.",
+        m_hl: "Bright garage",
+        m_hl_d: "The dark vignette WG lays over the garage scene becomes much lighter — a bright garage with no dark edges.",
         m_fog: "Fog removal",
         m_fog_d: "Removes fog on 60 maps — can give you more FPS.",
         m_fx: "Effects off",
